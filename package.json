@@ -1,0 +1,19 @@
+{
+  "name": "ai-adventure",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npx tsx watch server.ts",
+    "start": "npx tsx server.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.21.0",
+    "openai": "^4.104.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

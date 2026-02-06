@@ -1,0 +1,8 @@
+Setting: Dark fantasy dungeon crawl
+The player is a lone adventurer who has entered the Ruins of Ashenmoor,
+an ancient underground complex filled with traps, monsters, and treasure.
+Tone: Atmospheric, slightly dark, with moments of dark humor.
+Difficulty: Medium - the player should face real consequences but not die unfairly.
+Starting stats should be: HP 100, Gold 0, Level 1, XP 0.
+
+
