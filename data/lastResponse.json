@@ -1,0 +1,20 @@
+{
+  "passage": "The jagged maw of the Ruins of Ashenmoor yawns before you, swallowing the faint daylight like a gluttonous beast. With a deep breath that tastes of dust and poor life choices, you cross the threshold. The heavy stone door grinds shut behind you with a finality that whispers 'welcome to your tomb.' Cobwebs drape like forgotten party decorations from the vaulted ceiling, and your sputtering torch reveals rune-etched walls flickering with eldritch menace. The narrow corridor ahead stretches into gloom, flanked by shadowy alcoves that might hide treasure... or teeth.",
+  "choices": [
+    "Examine the ancient runes on the walls.",
+    "Proceed cautiously down the corridor.",
+    "Thoroughly search the entrance for traps or loot.",
+    "Turn back while you still can (coward)."
+  ],
+  "stats": {
+    "hp": 100,
+    "gold": 0,
+    "level": 1,
+    "xp": 0,
+    "strength": 14,
+    "agility": 10,
+    "intelligence": 7
+  },
+  "inventory": [],
+  "turnCount": 1
+}

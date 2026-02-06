@@ -1,0 +1,13 @@
+{
+  "stats": {
+    "hp": 100,
+    "gold": 0,
+    "level": 1,
+    "xp": 0,
+    "strength": 14,
+    "agility": 10,
+    "intelligence": 7
+  },
+  "inventory": [],
+  "turnCount": 1
+}

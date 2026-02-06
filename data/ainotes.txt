@@ -1,0 +1,6 @@
+SCENE: Entrance to the Ruins of Ashenmoor. Player has just entered the crumbling underground corridor.
+QUESTS: Survive the dungeon, seek treasure.
+NPCS_PRESENT: None.
+RECENT: 
+- Turn 1: Game start, player enters ruins.
+FLAGS: None.
